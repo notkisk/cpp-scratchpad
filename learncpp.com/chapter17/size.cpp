@@ -17,6 +17,5 @@ int main() {
       arr); // this is valid and will print the value at index 3 which is 3
   std::cout << std::get<9>(
       arr); // this is invalid index so it will throw a compile error
-  std::cin.get();
   return 0;
 }
